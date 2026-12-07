@@ -1,0 +1,3 @@
+Neural networks learn useful representations from data through layers of weighted transformations and nonlinear activation functions.
+Information retrieval systems rank documents by estimating relevance between a search query and indexed text using lexical or semantic signals.
+Conformal prediction produces uncertainty intervals with distribution-free coverage guarantees by calibrating residual scores on held-out data.
